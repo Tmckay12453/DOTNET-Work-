@@ -1,0 +1,18 @@
+// Collect the bill amount and tip percentage
+Console.Write("Enter the bill amount: ");
+decimal Bill = decimal.Parse(Console.ReadLine());
+Console.Write("Enter the tip percentage: ");
+decimal TipPercentage = decimal.Parse(Console.ReadLine());
+
+ // Display the entered values
+ Console.WriteLine($"Bill amount: {Bill}");
+ Console.WriteLine($"Tip percentage: {TipPercentage}");
+
+ // Calculate the tip and total
+decimal Tip = Bill * TipPercentage / 100;
+decimal Total = Bill + Tip;
+ // Calculate the tip and total
+
+ // Display the results
+ Console.WriteLine($"Tip amount: {Tip}");
+ Console.WriteLine($"Total amount: {Total}");
